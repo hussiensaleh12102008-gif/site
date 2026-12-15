@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hussiensaleh12102008-gif.github.io/site/sitemap.xml
