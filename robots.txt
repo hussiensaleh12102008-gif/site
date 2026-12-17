@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://genuine-meerkat-385850.netlify.app/sitemap.xml
+Sitemap: https://hussiensaleh12102008-gif.github.io/site/sitemap.xml
